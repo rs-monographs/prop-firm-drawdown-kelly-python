@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these verified Python labs or derivations in research, teaching, or desk tooling, please cite this repository."
+type: software
+title: "Prop Firm Drawdown Mathematics & Optimal Position Sizing — Verified Python Companion Laboratories"
+authors:
+  - name: "RS Monographs Editorial Desk"
+    website: "https://rsmonographs.com"
+repository-code: "https://github.com/rs-monographs/prop-firm-drawdown-kelly-python"
+url: "https://rsmonographs.com"
+abstract: "Absorbing-barrier ruin math, intraday trailing drawdown simulations, fractional Kelly sizing, and volatility targeting in verified Python."
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - "kelly-criterion"
+  - "risk-management"
+  - "position-sizing"
+  - "drawdown"
+  - "prop-trading"
+  - "quantitative-finance"
+  - "algorithmic-trading"
+  - "monte-carlo"
+  - "probability"
+  - "python"
+  - "scipy"
+  - "jupyter-notebook"
